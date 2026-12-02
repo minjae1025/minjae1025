@@ -2,7 +2,6 @@
 
 #### Contact me : s2455@e-mirim.hs.kr
 #### My School : [Mirim Meister High School](https://e-mirim.hs.kr)
-#### My Club : [JS Study](https://github.com/JS-Study-Club)
 
 <!--
 **minjae1025/minjae1025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
